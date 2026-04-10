@@ -1,0 +1,40 @@
+{
+    "schemaVersion": 1,
+    "id": "dhdimensionprofiles",
+    "version": "1.0.0",
+    "name": "Distant Horizons Dimension Profiles",
+    "description": "A mod to add per-dimension control over when Distant Horizons should be enabled, it can automatically enable/disable DH based on things like your dimension and Y-level.",
+    "authors": ["8Crafter"],
+    "contact": {
+        "email": "8crafteryt@gmail.com",
+        "homepage": "https://www.8crafter.com",
+        "sources": "https://github.com/8Crafter-Studios/Distant-Horizons-Dimension-Profiles.git",
+        "issues": "https://github.com/8Crafter-Studios/Distant-Horizons-Dimension-Profiles/issues",
+        "discord": "https://discord.gg/jrCTeHGuhx"
+    },
+    "license": "MIT",
+    "icon": "assets/dhdimensionprofiles/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": ["com._8crafter.dhdimensionprofiles.DHDimensionProfiles", "com._8crafter.dhdimensionprofiles.DHDimensionProfilesClient"],
+        "modmenu": ["com._8crafter.dhdimensionprofiles.DHDPModMenu"]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "1.21.10"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.discord": "https://discord.gg/jrCTeHGuhx",
+                "modmenu.youtube": "https://www.youtube.com/@8Crafter",
+                "modmenu.github_releases": "https://github.com/8Crafter-Studios/Distant-Horizons-Dimension-Profiles/releases",
+                "modmenu.modrinth": "https://modrinth.com/mod/distant-horizons-dimension-profiles",
+                "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/distant-horizons-dimension-profiles",
+                "modmenu.patreon": "https://patreon.com/8Crafter",
+                "modmenu.paypal": "https://www.paypal.com/paypalme/8Crafter"
+            },
+            "update_checker": true
+        }
+    }
+}

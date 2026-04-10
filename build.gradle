@@ -1,0 +1,67 @@
+plugins {
+    id 'fabric-loom' version '1.15-SNAPSHOT'
+    id 'maven-publish'
+}
+
+group = project.maven_group
+version = project.mod_version
+
+repositories {
+    mavenCentral()
+    maven { url = "https://maven.fabricmc.net/" }
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content {
+            includeGroup "maven.modrinth"
+        }
+    }
+    maven {
+        name = "Terraformers"
+        url = "https://maven.terraformersmc.com/"
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    // mappings "net.fabricmc:yarn:${yarn_mappings}:v2"
+    mappings(loom.layered {
+        officialMojangMappings()
+    })
+    // implementation "org.lwjgl:lwjgl-nfd:3.3.3"
+    // runtimeOnly "org.lwjgl:lwjgl-nfd:3.3.3:natives-windows"
+    // runtimeOnly "org.lwjgl:lwjgl-nfd:3.3.3:natives-linux"
+    // runtimeOnly "org.lwjgl:lwjgl-nfd:3.3.3:natives-macos"
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    modImplementation("com.terraformersmc:modmenu:${modmenu_version}")
+    /*
+     * additional Fabric required dependencies may be included in your example project 
+     * Add the Distant Horizons references below them.
+     */
+    
+    
+    // Distant Horizon example dependencies //
+    
+    // Add the DH Api for compile time development
+    implementation "maven.modrinth:DistantHorizonsApi:5.0.0" // maven
+    //implementation "blank:DistantHorizonsAPI:1.0.0" // local Jar file, file should be named in the format: "DistantHorizonsAPI-VERSION.jar" (IE "DistantHorizonsAPI-1.0.0.jar") or "DistantHorizonsAPI.jar"
+    
+    // Add the Full DH mod for runtime use
+    modRuntimeOnly "maven.modrinth:DistantHorizons:2.4.5-b-1.21.10" // maven
+    //modRuntimeOnly "blank:DistantHorizons:2.0.0a-dev" // local Jar file, file should use the name format: "DistantHorizons-VERSION.jar"  IE "DistantHorizons-2.0.0a-dev.jar"
+}
+
+loom {
+    splitEnvironmentSourceSets()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+}

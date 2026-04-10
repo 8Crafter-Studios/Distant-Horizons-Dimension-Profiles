@@ -1,0 +1,44 @@
+{
+    "key.category.dhdimensionprofiles.dhdimensionprofiles": "Distant Horizons Dimension Profiles",
+
+    "key.dhdimensionprofiles.toggle_mod": "Toggle Mod",
+    "key.dhdimensionprofiles.toggle_pos_source": "Toggle Position Source",
+
+    "key.dhdimensionprofiles.cycle_mode.global": "Cycle Mode (Global Override)",
+    "key.dhdimensionprofiles.force_on.global": "Toggle Force On (Global Override)",
+    "key.dhdimensionprofiles.force_off.global": "Toggle Force Off (Global Override)",
+    "key.dhdimensionprofiles.force_toggle.global": "Toggle Between Force On/Off (Global Override)",
+    "key.dhdimensionprofiles.mode_force_on.global": "Set Mode = Force On (Global Override)",
+    "key.dhdimensionprofiles.mode_force_off.global": "Set Mode = Force Off (Global Override)",
+    "key.dhdimensionprofiles.mode_auto.global": "Set Mode = Auto (Global Override)",
+
+    "key.dhdimensionprofiles.cycle_mode": "Cycle Mode (This Dimension)",
+    "key.dhdimensionprofiles.force_on": "Toggle Force On (This Dimension)",
+    "key.dhdimensionprofiles.force_off": "Toggle Force Off (This Dimension)",
+    "key.dhdimensionprofiles.force_toggle": "Toggle Between Force On/Off (This Dimension)",
+    "key.dhdimensionprofiles.mode_force_on": "Set Mode = Force On (This Dimension)",
+    "key.dhdimensionprofiles.mode_force_off": "Set Mode = Force Off (This Dimension)",
+    "key.dhdimensionprofiles.mode_auto": "Set Mode = Auto (This Dimension)",
+    "key.dhdimensionprofiles.inc_y": "Increase Threshold Y (This Dimension)",
+    "key.dhdimensionprofiles.dec_y": "Decrease Threshold Y (This Dimension)",
+    "key.dhdimensionprofiles.toggle_dim_override": "Toggle Overrides (This Dimension)",
+    "key.dhdimensionprofiles.toggle_direction": "Toggle Disable Direction (This Dimension)",
+
+    "dhdimensionprofiles.options": "Distant Horizons Dimension Profiles Config",
+
+    "option.dhdimensionprofiles.mod_enabled": "Mod Enabled",
+    "option.dhdimensionprofiles.mod_enabled.tooltip": "Whether or not the mod is enabled.",
+    "option.dhdimensionprofiles.use_player_pos": "Position Source",
+    "option.dhdimensionprofiles.use_player_pos.tooltip": "Whether to use the player's actual position or the position of the player's camera to determine the player's Y-level.",
+    "option.dhdimensionprofiles.mode.global": "Global Mode Override",
+    "option.dhdimensionprofiles.mode.global.tooltip": "The mode to use for all dimensions.\n\nThis overrides the per-dimension mode.",
+
+    "option.dhdimensionprofiles.dim_override": "Dimension Overrides Enabled",
+    "option.dhdimensionprofiles.dim_override.tooltip": "Whether the mod should apply to this dimension.\n\nIf disabled, the value set by the user in the Distant Horizons settings will be used for this dimension",
+    "option.dhdimensionprofiles.mode": "Mode",
+    "option.dhdimensionprofiles.mode.tooltip": "The mode to use for this dimension.\n\nFORCE_ON forces Distant Horizons to be on in this dimension at all times.\nFORCE_OFF forces Distant Horizons to be off in this dimension at all times.\nAUTO determines whether Distant Horizons should be on or off based on the player's Y-level.",
+    "option.dhdimensionprofiles.direction": "Disable Direction",
+    "option.dhdimensionprofiles.direction.tooltip": "Whether Distant Horizons should be disabled when the player is above or below the threshold.",
+    "option.dhdimensionprofiles.threshold_y": "Threshold Y",
+    "option.dhdimensionprofiles.threshold_y.tooltip": "The Y-level at which Distant Horizons should be disabled upon passing."
+}
